@@ -62,6 +62,9 @@ As of ESPHome 2025.10+ onwards, you must manually enable 'CONFIG_BT_ENABLED' in 
 framework:
   type: arduino
   version: latest
+  advanced:
+    include_builtin_idf_components:
+      - bt
   sdkconfig_options:
     CONFIG_BT_ENABLED: "y"
 ```
